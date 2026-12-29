@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Camilla Waldemar | AI portfolio</title>
+<meta name="description" content="Projects Camilla Waldemar has built and tested with AI.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2317352a'/%3E%3Crect x='5' y='2' width='6' height='12' fill='%23f0be2c'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <svg class="route" viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true"><path d="M0 500C0 425 90 432 230 428S520 440 610 370S640 235 740 215S850 130 880 80S960 10 1010 -20"/></svg>
+    <h1>Camilla Waldemar</h1>
+    <p class="lead">Projects I have built and tested with AI</p>
+    <p class="about">I study Accounting and Finance at the University of Southern Denmark and build robots in my student job in finance. These projects are from the course AI in Accounting and Business. More will follow, also from outside the course.</p>
+  </div>
+</header>
+
+<main>
+<div class="wrap trail">
+
+  <!-- ExamStudio -->
+  <article class="stop" id="examstudio">
+    <div>
+      <h2>ExamStudio</h2>
+      <p class="lead">A practice website for the oral exam in Data Analytics in Accounting.</p>
+      <dl>
+        <div><dt>What it does</dt><dd>My own addition is an oral examiner. The student explains a solution out loud, gets two follow-up questions, hints when stuck, and feedback at the end.</dd></div>
+        <div><dt>How AI is used</dt><dd>OpenAI models turn speech into text and play the examiner. Answers are judged against reference answers computed from the course data.</dd></div>
+        <div><dt>What I took from it</dt><dd>The exam is oral, so the grade depends on explaining why a method works. Students need to practise defending an answer, not only producing it.</dd></div>
+      </dl>
+      <ul class="links"><li><a href="https://exam-practice.camillawaldemar.workers.dev">Open website</a></li><li><a href="https://github.com/camillawaldemar/exam-practice">Code on GitHub</a></li></ul>
+    </div>
+    <figure>
+      <img src="images/examstudio.png" width="598" height="406" alt="The examiner asks how to get the same result with formulas instead of a PivotTable. The student answers with SUMIFS and gets feedback on what was strong and what to improve.">
+      <figcaption>The end of a session: the last question, the answer and the feedback.</figcaption>
+    </figure>
+  </article>
+
+  <!-- GeoGuessr -->
+  <article class="stop" id="geoguessr">
+    <div>
+      <h2>GeoGuessr assistant</h2>
+      <p class="lead">A small help service for GeoGuessr beginners, with me as the expert.</p>
+      <dl>
+        <div><dt>What it does</dt><dd>Beginners ask questions in an online form. The assistant drafts an answer from a knowledge base, waits for my approval and then sends the email.</dd></div>
+        <div><dt>How AI is used</dt><dd>An AI assistant in VS Code follows written instructions and may only answer from the knowledge base. When I correct an answer, it also suggests a change to the knowledge base.</dd></div>
+        <div><dt>What I took from it</dt><dd>The assistant is only as good as what it is given. The knowledge base had errors, so five of ten drafts were wrong. After my corrections, it got all five right, also when the questions were rephrased.</dd></div>
+      </dl>
+    </div>
+    <figure>
+      <table class="fixes">
+        <thead><tr><th scope="col">First draft</th><th scope="col">After my correction</th></tr></thead>
+        <tbody>
+          <tr><td>Thailand drives on the right</td><td>Thailand drives on the left</td></tr>
+          <tr><td>ß is also used in Switzerland</td><td>ß points to Germany or Austria</td></tr>
+          <tr><td>Stop signs in Spain say ALTO</td><td>They say STOP. ALTO is used in Mexico</td></tr>
+          <tr><td>Slovakia uses .sl</td><td>Slovakia uses .sk</td></tr>
+          <tr><td>Norway has white centre lines</td><td>Norway has yellow centre lines</td></tr>
+        </tbody>
+      </table>
+    </figure>
+  </article>
+
+  <!-- Invoices -->
+  <article class="stop" id="invoices">
+    <div>
+      <h2>Invoices</h2>
+      <p class="lead">Four ways to turn 50 PDF invoices into data, checked against the correct answers.</p>
+      <dl>
+        <div><dt>What it does</dt><dd>Fixed rules, a cheap LLM, an expensive LLM and my own hybrid all read the same 50 invoices.</dd></div>
+        <div><dt>How AI is used</dt><dd>In the hybrid, the cheap LLM (Gemini 3.1 Flash-Lite) only copies what is printed. R calculates the amounts and flags figures that do not add up.</dd></div>
+        <div><dt>What I took from it</dt><dd>The expensive LLM cost about 35 times as much as the cheap one and got fewer invoices right. The hybrid was developed on the same 50 invoices, so it may do worse on new ones.</dd></div>
+      </dl>
+    </div>
+    <figure>
+      <p class="chart-title">Invoices with all amounts correct</p>
+      <p class="chart-note">Out of 50</p>
+      <ul class="cols"><li><div class="plot"><span class="value">24</span><span class="bar" style="height:79px"></span></div><span class="name">Fixed rules</span></li><li><div class="plot"><span class="value">28</span><span class="bar" style="height:92px"></span></div><span class="name">Cheap LLM</span></li><li><div class="plot"><span class="value">23</span><span class="bar" style="height:76px"></span></div><span class="name">Expensive LLM</span></li><li class="best"><div class="plot"><span class="value">50</span><span class="bar" style="height:165px"></span></div><span class="name">My hybrid</span></li></ul>
+    </figure>
+  </article>
+
+  <!-- Build-A-Case -->
+  <article class="stop" id="build-a-case">
+    <div>
+      <h2>Can a robot file our invoices?</h2>
+      <p class="lead">A teaching case I made about robots in accounting.</p>
+      <dl>
+        <div><dt>What it does</dt><dd>Students build a robot in Power Automate that files invoices from emails by fixed rules. It is inspired by one of my own robots from work.</dd></div>
+        <div><dt>How AI is used</dt><dd>An LLM helps plan the robot, write the expressions and find errors. Afterwards, Copilot is tested as a replacement for the robot.</dd></div>
+        <div><dt>What I took from it</dt><dd>Once the robot worked, both were right every time: the robot on 10 test emails and Copilot on 50 emails in three runs. The robot is still the better choice when the rules are fixed and errors are costly, because it is easier to audit. The LLM was most useful for building it.</dd></div>
+      </dl>
+      <ul class="links"><li><a href="https://github.com/camillawaldemar/Build-A-Case">Case on GitHub</a></li></ul>
+    </div>
+    <figure>
+      <img src="images/robot.png" width="618" height="520" alt="The last part of the robot in Power Automate. After rule 5, a condition splits the flow: true saves the file and moves the email, false only moves the email.">
+      <figcaption>The end of the robot. If all five rules are met, the PDF is saved. If not, the email goes to a person.</figcaption>
+    </figure>
+  </article>
+
+  <!-- Lost in the Middle -->
+  <article class="stop" id="lost-in-the-middle">
+    <div>
+      <h2>Lost in the Middle</h2>
+      <p class="lead">Do AI models still overlook information in the middle of a text?</p>
+      <dl>
+        <div><dt>What it does</dt><dd>It repeats a test from Liu et al. (2024) on newer models. Each model got 500 questions with 20 documents each, and only one document had the answer.</dd></div>
+        <div><dt>How AI is used</dt><dd>Here, AI is what is being tested: <span class="nowrap">GPT-4o-mini</span>, <span class="nowrap">GPT-6 Luna</span> and <span class="nowrap">Claude Haiku 5.5</span>.</dd></div>
+        <div><dt>What I took from it</dt><dd>All three did worse when the answer was in the middle than when it was first. Put the most important text first, and always double-check the output.</dd></div>
+      </dl>
+      <ul class="links"><li><a href="https://github.com/camillawaldemar/3-replication">Code and results on GitHub</a></li><li><a href="https://doi.org/10.1162/tacl_a_00638">The original paper</a></li></ul>
+    </div>
+    <figure>
+      <p class="chart-title">Share of correct answers</p>
+      <p class="chart-note">The axis starts at 60%</p>
+      <svg class="lines" viewBox="0 0 460 340" role="img" aria-label="Line chart. Share of correct answers when the answer is in document 1 and in document 10: Claude Haiku 5.5 falls from 84.0 to 73.8 percent, GPT-6 Luna from 72.2 to 68.0 percent, GPT-4o-mini from 70.8 to 63.6 percent."><line x1="46" x2="328" y1="292.0" y2="292.0" stroke="#dfe8df"/><text class="axis" x="38" y="296.5" text-anchor="end">60%</text><line x1="46" x2="328" y1="236.4" y2="236.4" stroke="#dfe8df"/><text class="axis" x="38" y="240.9" text-anchor="end">65%</text><line x1="46" x2="328" y1="180.8" y2="180.8" stroke="#dfe8df"/><text class="axis" x="38" y="185.3" text-anchor="end">70%</text><line x1="46" x2="328" y1="125.2" y2="125.2" stroke="#dfe8df"/><text class="axis" x="38" y="129.7" text-anchor="end">75%</text><line x1="46" x2="328" y1="69.6" y2="69.6" stroke="#dfe8df"/><text class="axis" x="38" y="74.1" text-anchor="end">80%</text><line x1="46" x2="328" y1="14.0" y2="14.0" stroke="#dfe8df"/><text class="axis" x="38" y="18.5" text-anchor="end">85%</text><text class="axis" x="46.0" y="312" text-anchor="middle">1</text><text class="axis" x="105.4" y="312" text-anchor="middle">5</text><text class="axis" x="179.6" y="312" text-anchor="middle">10</text><text class="axis" x="253.8" y="312" text-anchor="middle">15</text><text class="axis" x="328.0" y="312" text-anchor="middle">20</text><text class="axis" x="187" y="336" text-anchor="middle">Position of the document with the answer</text><polyline fill="none" stroke="#0B7D4A" stroke-width="2.5" stroke-linejoin="round" points="46.0,25.1 105.4,105.2 179.6,138.5 253.8,127.4 328.0,100.7"/><circle cx="46.0" cy="25.1" r="5" fill="#0B7D4A" stroke="#fff" stroke-width="2"><title>Claude Haiku 5.5, document 1: 84.0% correct</title></circle><circle cx="105.4" cy="105.2" r="5" fill="#0B7D4A" stroke="#fff" stroke-width="2"><title>Claude Haiku 5.5, document 5: 76.8% correct</title></circle><circle cx="179.6" cy="138.5" r="5" fill="#0B7D4A" stroke="#fff" stroke-width="2"><title>Claude Haiku 5.5, document 10: 73.8% correct</title></circle><circle cx="253.8" cy="127.4" r="5" fill="#0B7D4A" stroke="#fff" stroke-width="2"><title>Claude Haiku 5.5, document 15: 74.8% correct</title></circle><circle cx="328.0" cy="100.7" r="5" fill="#0B7D4A" stroke="#fff" stroke-width="2"><title>Claude Haiku 5.5, document 20: 77.2% correct</title></circle><text x="340.0" y="105.7">Claude Haiku 5.5</text><polyline fill="none" stroke="#2F62B5" stroke-width="2.5" stroke-linejoin="round" points="46.0,156.3 105.4,191.9 179.6,203.0 253.8,207.5 328.0,205.3"/><circle cx="46.0" cy="156.3" r="5" fill="#2F62B5" stroke="#fff" stroke-width="2"><title>GPT-6 Luna, document 1: 72.2% correct</title></circle><circle cx="105.4" cy="191.9" r="5" fill="#2F62B5" stroke="#fff" stroke-width="2"><title>GPT-6 Luna, document 5: 69.0% correct</title></circle><circle cx="179.6" cy="203.0" r="5" fill="#2F62B5" stroke="#fff" stroke-width="2"><title>GPT-6 Luna, document 10: 68.0% correct</title></circle><circle cx="253.8" cy="207.5" r="5" fill="#2F62B5" stroke="#fff" stroke-width="2"><title>GPT-6 Luna, document 15: 67.6% correct</title></circle><circle cx="328.0" cy="205.3" r="5" fill="#2F62B5" stroke="#fff" stroke-width="2"><title>GPT-6 Luna, document 20: 67.8% correct</title></circle><text x="340.0" y="210.3">GPT-6 Luna</text><polyline fill="none" stroke="#C08A00" stroke-width="2.5" stroke-linejoin="round" points="46.0,171.9 105.4,209.7 179.6,252.0 253.8,245.3 328.0,229.7"/><circle cx="46.0" cy="171.9" r="5" fill="#C08A00" stroke="#fff" stroke-width="2"><title>GPT-4o-mini, document 1: 70.8% correct</title></circle><circle cx="105.4" cy="209.7" r="5" fill="#C08A00" stroke="#fff" stroke-width="2"><title>GPT-4o-mini, document 5: 67.4% correct</title></circle><circle cx="179.6" cy="252.0" r="5" fill="#C08A00" stroke="#fff" stroke-width="2"><title>GPT-4o-mini, document 10: 63.6% correct</title></circle><circle cx="253.8" cy="245.3" r="5" fill="#C08A00" stroke="#fff" stroke-width="2"><title>GPT-4o-mini, document 15: 64.2% correct</title></circle><circle cx="328.0" cy="229.7" r="5" fill="#C08A00" stroke="#fff" stroke-width="2"><title>GPT-4o-mini, document 20: 65.6% correct</title></circle><text x="340.0" y="234.7">GPT-4o-mini</text></svg>
+    </figure>
+  </article>
+
+</div>
+
+<section class="more">
+  <div class="wrap">
+    <h2>More projects</h2>
+    <div class="groups">
+
+      <div>
+        <h3>Websites and tools</h3>
+        <article class="item">
+          <div class="head"><h4>Should I evolve this Pokémon?</h4><span class="where">Assignment 1</span></div>
+          <p>Pick a Pokémon and see if it is worth evolving. It covers 811 entries, and the code was made with Claude.</p>
+          <ul class="links"><li><a href="https://camillawaldemar.github.io/PokemonApp/">Open website</a></li><li><a href="https://github.com/camillawaldemar/PokemonApp">GitHub</a></li></ul>
+        </article>
+        <article class="item">
+          <div class="head"><h4>P-card audit</h4><span class="where">Assignment 1</span></div>
+          <p>Tests of a university’s purchasing card transactions, and an app where auditors ask questions in plain language. Gemini turns the questions into SQL.</p>
+          <ul class="links"><li><a href="https://pcard-audit-app.streamlit.app">Open website</a></li><li><a href="https://github.com/camillawaldemar/pcard-audit-app">GitHub</a></li></ul>
+        </article>
+        <article class="item">
+          <div class="head"><h4>Policy assistant</h4><span class="where">Assignment 1</span></div>
+          <p>Answers questions about company policies on a website and in Slack. Of three methods, I preferred an LLM with a vector index: as accurate as giving it every policy, but with about an eighth of the tokens.</p>
+          <ul class="links"><li><a href="https://camillaai.shinyapps.io/policy-assistant/">Open website</a></li><li><a href="https://github.com/camillawaldemar/policy-assistant">GitHub</a></li></ul>
+        </article>
+        <article class="item">
+          <div class="head"><h4>Monthly customer report</h4><span class="where">Assignment 2</span></div>
+          <p>An AI agent reads customer reviews and builds a monthly report. In the first test it skipped the reading and used a keyword script, so checks were added to catch that.</p>
+        </article>
+        <article class="item">
+          <div class="head"><h4>AI job interview simulator</h4><span class="where">Assignment 3</span></div>
+          <p>Practise questions about AI for a job interview and get feedback. One version is a website, the other runs in VS Code.</p>
+          <ul class="links"><li><a href="https://ai-interview-simulator.camillawaldemar.workers.dev">Open website</a></li><li><a href="https://github.com/camillawaldemar/ai-interview-simulator">GitHub, website</a></li><li><a href="https://github.com/camillawaldemar/ai-interview-simulator-project">GitHub, VS Code</a></li></ul>
+        </article>
+        <article class="item">
+          <div class="head"><h4>Hiking routes</h4><span class="where">Assignment 3, in progress</span></div>
+          <p>A website with hiking routes, and how to get there and home again by car or public transport.</p>
+        </article>
+      </div>
+
+      <div>
+        <h3>Tests and analyses</h3>
+        <article class="item">
+          <div class="head"><h4>Does AI tell you what you want to hear?</h4><span class="where">Assignment 3</span></div>
+          <p>Four replications of studies on AI and honesty. In the first, the model agreed with the user when the answer was a judgement, but rarely when it knew a clear fact.</p>
+          <ul class="links"><li><a href="https://github.com/camillawaldemar/sycophancy-replication">GitHub</a></li></ul>
+        </article>
+        <article class="item">
+          <div class="head"><h4>Trendslop</h4><span class="where">Assignment 3</span></div>
+          <p>Does AI give trendy advice instead of advice that fits the situation? In strategy it mostly did, but not in forecasting.</p>
+          <ul class="links"><li><a href="https://github.com/camillawaldemar/trendslop-replication">GitHub</a></li></ul>
+        </article>
+        <article class="item">
+          <div class="head"><h4>From internet text to an AI assistant</h4><span class="where">Assignment 2</span></div>
+          <p>The steps behind a language model, including training a small one and running another on my own computer.</p>
+          <ul class="links"><li><a href="https://github.com/camillawaldemar/internet-text-to-ai-assistant">GitHub</a></li></ul>
+        </article>
+        <article class="item">
+          <div class="head"><h4>Do fancy annual reports mean higher profit?</h4><span class="where">Assignment 1</span></div>
+          <p>Gemini rated how fancy the annual reports of 100 listed Danish companies look. It explained almost none of the variation in profit (R-squared of 0.007).</p>
+        </article>
+        <article class="item">
+          <div class="head"><h4>Sheep, shelves and hotel rooms</h4><span class="where">Assignment 1</span></div>
+          <p>Counting sheep in a photo, finding empty spots on store shelves and predicting hotel cancellations, with both LLMs and machine learning models.</p>
+        </article>
+      </div>
+
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="end">
+  <div class="wrap"><span>Camilla Waldemar</span><a href="https://github.com/camillawaldemar">GitHub profile</a></div>
+</footer>
+
+</body>
+</html>
